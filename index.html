@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h2 id="question">Question text</h2>
+    <div>
+      <label class="option"><input type="radio" name="answer" value="0"> Option 1</label><br>
+      <label class="option"><input type="radio" name="answer" value="1"> Option 2</label><br>
+      <label class="option"><input type="radio" name="answer" value="2"> Option 3</label><br>
+      <label class="option"><input type="radio" name="answer" value="3"> Option 4</label>
+    </div>
+    <button onclick="nextQuestion()">Next</button>
+    <div id="result"></div>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
